@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+}
+
+aside {
+  width: 240px;
+  padding: 32px 47px;
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.5);
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.5);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.5);
+}
+
+.overview {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+}
+
+.overview h3 {
+  color: #3f3f3f;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.overview ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+}
+
+.overview ul a {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.friends {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+}
+
+.friends .profile {
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.profile div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+}
+
+.profile div h4 {
+  font-size: 14px;
+}
+
+.profile div span {
+  font-size: 8px;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  row-gap: 18px;
+}
+
+.settings ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.settings ul a {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.settings ul .logout {
+  color: #ff0000;
+}
+
+.main {
+  padding: 20px 0;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 24px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  border: 1px solid gray;
+  border-radius: 12px;
+  padding: 20px 16px;
+  width: 772px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.filter {
+  cursor: pointer;
+}
+
+.on-course {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: start;
+  background-color: #702dff;
+  margin-top: 24px;
+  border-radius: 20px;
+  padding: 20px 24px;
+  position: relative;
+}
+
+.on-course h3 {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 200;
+  text-transform: uppercase;
+  letter-spacing: 0%;
+}
+
+.on-course h1 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0%;
+}
+
+.on-course button {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  background-color: #202020;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.star {
+  position: absolute;
+  right: 80px;
+  top: 45px;
+}
+
+.prof-sec {
+  background-color: aquamarine;
+  width: 296px;
+  height: 100vh;
+}
